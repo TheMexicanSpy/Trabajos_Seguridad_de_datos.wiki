@@ -15,3 +15,12 @@ Permite:
 EL *Logging* está relacionado con la SIEM, como Wazuh. EL tracing se utiliza para coorelacionar una querie desde el front de tu arquitectura y relacionarlo con una consulta en la DB.
 
 para la actividad: Instalar wazuh e integrar snort3. Crear un .txt con datos de tarjeta de crédito (buscar expresiones regulares CC), realizar el diagrama de arquitectura(investigar eso).
+
+## Hardening de CentOS7 con CIS Benchmark Repaso
+Hardenig de mi elección, instalar agente de wazuh y obtener porcentaje
+
+¿Que prácticas de hardening hay?
+* Usar llaves
+* No usar superusuario
+* Desactivar servicios innecesarios
+* Descativar puertos abiertos no usados
